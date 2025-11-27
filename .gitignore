@@ -1,0 +1,263 @@
+# Learning Repository - .gitignore
+# Common patterns for various languages and tools
+
+# ========================
+# Operating System Files
+# ========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ========================
+# IDEs and Editors
+# ========================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs (IntelliJ, PyCharm, WebStorm, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ========================
+# Language-Specific
+# ========================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+*.cover
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# Node.js / JavaScript
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+.node_repl_history
+*.tgz
+.yarn-integrity
+.env.local
+.env.*.local
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+dist/
+.vuepress/dist
+.serverless/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+target/
+.gradle/
+build/
+.settings/
+.classpath
+.project
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+
+# Ruby
+*.gem
+*.rbc
+/.config
+/coverage/
+/InstalledFiles
+/pkg/
+/spec/reports/
+/spec/examples.txt
+/test/tmp/
+/test/version_tmp/
+/tmp/
+.bundle/
+vendor/bundle
+
+# C/C++
+*.o
+*.ko
+*.obj
+*.elf
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# ========================
+# Build Tools & Packages
+# ========================
+
+# General build outputs
+build/
+dist/
+out/
+target/
+*.log
+
+# ========================
+# Databases
+# ========================
+
+*.sqlite
+*.sqlite3
+*.db
+
+# ========================
+# Environment & Secrets
+# ========================
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Secrets and credentials
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+*.credentials
+
+# API keys and tokens
+.api_keys
+.tokens
+
+# ========================
+# Dependencies
+# ========================
+
+# Package manager lock files (keep these commented - usually want to commit them)
+# package-lock.json
+# yarn.lock
+# Gemfile.lock
+# Pipfile.lock
+
+# ========================
+# Testing & Coverage
+# ========================
+
+coverage/
+*.coverage
+.nyc_output/
+test-results/
+junit.xml
+
+# ========================
+# Temporary Files
+# ========================
+
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+*.orig
+*.cache
+
+# ========================
+# Logs
+# ========================
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# Project-Specific
+# ========================
+
+# Add project-specific patterns below as needed
+# Example:
+# data/raw/
+# experiments/failed/
